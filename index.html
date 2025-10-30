@@ -1,26 +1,126 @@
 <!DOCTYPE html>
 <html>
+<head>
+    <title>Continental Hotel Reservation Form</title>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            text-align: center;
+            color: red;
+        }
+        form {
+            width: 450px;
+            margin: 30px auto;
+            background-color: #d9ecf2;
+            border: 2px solid #7a7a7a;
+            padding: 10px;
+        }
+        table {
+            width: 100%;
+        }
+        td {
+            padding: 5px;
+            vertical-align: middle;
+        }
+        label {
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="number"], input[type="time"], select {
+            width: 95%;
+            padding: 5px;
+        }
+        input[type="radio"], input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        .button {
+            text-align: center;
+        }
+        input[type="submit"] {
+            background-color: #ccc;
+            border: 1px solid #666;
+            padding: 6px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #aaa;
+        }
+    </style>
+</head>
+<body>
 
-    <head>
-        <title>
-            Continental Hotel Reservation Form
-        </title>
+    <h2>Continental Hotel Reservation Form</h2>
 
-        <style>
-            body { background-color: rgb(216, 216, 216); font-family: Arial, sans-serif;}
-            
-        </style>
+    <form>
+        <table>
+            <tr>
+                <td><label for="name">Name</label></td>
+                <td><input type="text" id="name" placeholder="Enter your name"></td>
+            </tr>
 
-    </head>
+            <tr>
+                <td><label for="email">eMail</label></td>
+                <td><input type="email" id="email" value="info@continental.pk"></td>
+            </tr>
 
-    <body>
+            <tr>
+                <td><label for="mobile">Mobile No</label></td>
+                <td><input type="text" id="mobile" placeholder="Enter your cell number"></td>
+            </tr>
 
-        <h2>
-            Continental Hotel Reservation Form
+            <tr>
+                <td><label for="arrival">Arrival Time</label></td>
+                <td><input type="text" id="arrival" placeholder="Enter your arrival time"></td>
+            </tr>
 
-        </h2>
+            <tr>
+                <td><label for="departure">Departure</label></td>
+                <td><input type="text" id="departure"></td>
+            </tr>
 
-        
-    </body>
+            <tr>
+                <td><label>Room Type</label></td>
+                <td>
+                    <input type="radio" name="room" value="single">Single
+                    <input type="radio" name="room" value="double">Double
+                    <input type="radio" name="room" value="suite">Presidential Suite
+                </td>
+            </tr>
 
+            <tr>
+                <td><label>Preferences</label></td>
+                <td>
+                    <input type="checkbox" name="pref" value="non-smoking">Non-Smoking
+                    <input type="checkbox" name="pref" value="internet">Internet
+                    <input type="checkbox" name="pref" value="mattress">Firm Mattress
+                </td>
+            </tr>
+
+            <tr>
+                <td><label>Mode of Payment</label></td>
+                <td>
+                    <input type="checkbox" name="pay" value="cash">Cash
+                    <input type="checkbox" name="pay" value="check">Check
+                    <input type="checkbox" name="pay" value="card">Credit Card
+                    <select>
+                        <option>Select Card</option>
+                        <option>Visa</option>
+                        <option>MasterCard</option>
+                        <option>American Express</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="button">
+                    <input type="submit" value="Send Data">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
 </html>
